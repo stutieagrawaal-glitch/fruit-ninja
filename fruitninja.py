@@ -18,7 +18,7 @@ except ImportError:
     Image = None
     print("To use photos: py -m pip install pillow")
 
-PORT = "COM26"       # Change to your ESP32 COM port
+PORT = "COM26"       
 BAUD = 115200
 
 WIDTH = 1000
